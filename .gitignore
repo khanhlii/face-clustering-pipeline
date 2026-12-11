@@ -1,5 +1,3 @@
 .venv
 .DS_Store
-data/*
-!data/preprocessing/
-!data/preprocessing/*.py
+data/raw
